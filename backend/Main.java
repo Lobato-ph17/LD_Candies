@@ -24,5 +24,12 @@ public class Main {
         System.out.println("O custo total somando todas as despesas é de: " + custoTotal + ", e o custo por cada unidade é de: " + custoUnidade);
         System.out.println(new BigDecimal("0.1").add(new BigDecimal("0.2")));
 
+        Ingrediente leiteCondensado = new Ingrediente("Leite Condensado", new BigDecimal("4.75"), new BigDecimal("395"), "g");
+        Ingrediente cremeDeLeite = new Ingrediente("Creme de Leite", new BigDecimal("2.50"), new BigDecimal("200"), "g");
+
+        System.out.println(leiteCondensado.getNome() + " (embalagem inteira): " + leiteCondensado.custoDe(new BigDecimal("395")));
+        System.out.println(leiteCondensado.getNome() + " (metade): " + leiteCondensado.custoDe(new BigDecimal("197.5")));
+        System.out.println(cremeDeLeite.getNome() + " (embalagem inteira): " + cremeDeLeite.custoDe(new BigDecimal("200")));
+
     }
 }
