@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 
 public class Ingrediente {
-    private String nome;
+    private String nome; 
     private BigDecimal precoEmbalagem;
     private BigDecimal quantidadeEmbalagem;
     private String unidade;
@@ -18,11 +18,16 @@ public class Ingrediente {
 
     public BigDecimal custoDe(BigDecimal quantidadeUsada) {
         return precoEmbalagem
-            .multiply(quantidadeUsada)
-            .divide(quantidadeEmbalagem, 4, RoundingMode.HALF_UP); 
+               .multiply(quantidadeUsada)
+               .divide(quantidadeEmbalagem, 4 , RoundingMode.HALF_UP);
     }
 
-    public String getNome() {
+    public BigDecimal custoPor100(){
+        return custoDe(new BigDecimal("100"));
+    }
+
+    public String getNome(){
         return nome;
     }
 }
+
