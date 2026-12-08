@@ -1,4 +1,4 @@
-package LD_Candies.backend;
+package com.ldcandies;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
