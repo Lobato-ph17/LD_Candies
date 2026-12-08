@@ -29,5 +29,9 @@ public class Ingrediente {
     public String getNome(){
         return nome;
     }
+
+    public String getUnidade(){
+        return unidade;
+    }
 }
 

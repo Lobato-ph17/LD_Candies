@@ -34,5 +34,13 @@ public class Main {
         ItemReceita linhaLeite = new ItemReceita(leiteCondensado, new BigDecimal("395")); 
         System.out.println("Custo da linha do leite condensado: " + linhaLeite.custo());
 
+        Receita mousseMaracuja = new Receita("Mousse de Maracujá", 7);
+        mousseMaracuja.adicionarItem(linhaLeite);
+
+        ItemReceita linhaCreme = new ItemReceita(cremeDeLeite, new BigDecimal("200"));
+        mousseMaracuja.adicionarItem(linhaCreme);
+
+        System.out.println("Custo total da receita: " + mousseMaracuja.custoTotal());
+
     }
 }
